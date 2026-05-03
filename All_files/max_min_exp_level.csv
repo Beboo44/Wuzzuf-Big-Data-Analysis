@@ -1,0 +1,586 @@
+job_title_group,min_experience_years,max_experience_years,Avg_experience_years,career_level
+QA Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+QA Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+QA Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Management,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+IT Infrastructure Engineer,7.0,10.0,8.5,['Lead / Principal']
+Sales & Business Development,4.0,10.0,7.0,"['Mid-Level', 'Lead / Principal']"
+Marketing & Content,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,1.0,2.0,1.5,['Junior']
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Project Manager,7.0,10.0,8.5,['Lead / Principal']
+Operations & Administration,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Technical Support Engineer,3.0,4.0,3.5,['Mid-Level']
+DevOps Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,7.0,4.5,"['Junior', 'Senior']"
+IT Infrastructure Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Frontend Developer,4.0,8.0,6.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,0.0,1.0,0.5,"['Fresh Graduate', 'Junior']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,0.0,1.0,0.5,"['Fresh Graduate', 'Junior']"
+AI/ML Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Management,4.0,8.0,6.0,"['Mid-Level', 'Senior']"
+Product Manager,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Backend Developer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+Education & Training,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+IT Infrastructure Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Product Manager,7.0,6.0,6.5,['Senior']
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+AI/ML Engineer,1.0,2.0,1.5,['Junior']
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,5.0,4.0,['Mid-Level']
+Security Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+AI/ML Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+QA Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Data Scientist,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Data Scientist,2.0,6.0,4.0,"['Junior', 'Senior']"
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Mobile Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+DevOps Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Business Analyst,2.0,6.0,4.0,"['Junior', 'Senior']"
+Sales & Business Development,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,1.0,2.0,1.5,['Junior']
+Other (Engineering),5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+QA Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Project Manager,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Sales & Business Development,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Project Manager,2.0,7.0,4.5,"['Junior', 'Senior']"
+Mobile Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Backend Developer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+IT Infrastructure Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Data Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Consulting & Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+AI/ML Engineer,4.0,15.0,9.5,"['Mid-Level', 'Lead / Principal']"
+AI/ML Engineer,3.0,5.0,4.0,['Mid-Level']
+AI/ML Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+DevOps Engineer,15.0,20.0,17.5,['Executive / Expert']
+AI/ML Engineer,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Management,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+DevOps Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Mobile Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Frontend Developer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Backend Developer,2.0,7.0,4.5,"['Junior', 'Senior']"
+Business Analyst,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+HR & Recruitment,6.0,8.0,7.0,['Senior']
+Mobile Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Sales & Business Development,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Mobile Developer,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Data Scientist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Sales & Business Development,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Sales & Business Development,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+QA Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,6.0,4.0,"['Junior', 'Senior']"
+Sales & Business Development,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Full Stack Developer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Consulting & Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Full Stack Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+IT Infrastructure Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Security Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Security Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Backend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Sales & Business Development,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Management,15.0,20.0,17.5,['Executive / Expert']
+Full Stack Developer,2.0,7.0,4.5,"['Junior', 'Senior']"
+Frontend Developer,3.0,5.0,4.0,['Mid-Level']
+QA Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Full Stack Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Data Analyst,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Data Analyst,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Consulting & Specialist,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Sales & Business Development,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Security Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Data Analyst,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Product Manager,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,8.0,6.0,7.0,['Senior']
+Technical Support Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+DevOps Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+ERP Specialist,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+IT Infrastructure Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Product Manager,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Technical Support Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+AI/ML Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+AI/ML Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Sales & Business Development,2.0,6.0,4.0,"['Junior', 'Senior']"
+Backend Developer,2.0,7.0,4.5,"['Junior', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Frontend Developer,8.0,10.0,9.0,['Lead / Principal']
+Technical Support Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+ERP Specialist,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Sales & Business Development,4.0,9.0,6.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,10.0,6.0,8.0,['Senior']
+Project Manager,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+DevOps Engineer,10.0,10.0,10.0,['Lead / Principal']
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Marketing & Content,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+QA Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+ERP Specialist,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Software Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Data Analyst,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+QA Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Project Manager,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+AI/ML Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Data Analyst,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Software Engineer,5.0,8.0,6.5,"['Mid-Level', 'Senior']"
+Management,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Management,20.0,6.0,13.0,['Senior']
+QA Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,6.0,8.0,7.0,['Senior']
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+ERP Specialist,8.0,6.0,7.0,['Senior']
+Software Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Education & Training,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+AI/ML Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Operations & Administration,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,7.0,6.0,6.5,['Senior']
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Product Manager,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Software Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+Backend Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,7.0,4.0,"['Junior', 'Senior']"
+Business Analyst,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+AI/ML Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Sales & Business Development,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Backend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Management,8.0,20.0,14.0,['Executive / Expert']
+DevOps Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,2.0,7.0,4.5,"['Junior', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Data Engineer,8.0,6.0,7.0,['Senior']
+Technical Support Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Other (Engineering),7.0,10.0,8.5,['Lead / Principal']
+Security Engineer,5.0,8.0,6.5,"['Mid-Level', 'Senior']"
+Mobile Developer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Product Manager,8.0,10.0,9.0,['Lead / Principal']
+Backend Developer,8.0,15.0,11.5,['Lead / Principal']
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+QA Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Technical Support Engineer,1.0,2.0,1.5,['Junior']
+Software Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,7.0,6.0,6.5,['Senior']
+Full Stack Developer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+IT Infrastructure Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Software Engineer,5.0,20.0,12.5,"['Mid-Level', 'Executive / Expert']"
+Sales & Business Development,3.0,4.0,3.5,['Mid-Level']
+Sales & Business Development,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Management,7.0,10.0,8.5,['Lead / Principal']
+Sales & Business Development,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Sales & Business Development,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+HR & Recruitment,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Management,10.0,6.0,8.0,['Senior']
+Sales & Business Development,2.0,6.0,4.0,"['Junior', 'Senior']"
+Frontend Developer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+IT Infrastructure Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Consulting & Specialist,8.0,6.0,7.0,['Senior']
+Consulting & Specialist,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+Business Analyst,3.0,5.0,4.0,['Mid-Level']
+Frontend Developer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+Technical Support Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,20.0,11.5,"['Mid-Level', 'Executive / Expert']"
+Technical Support Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+IT Infrastructure Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Business Analyst,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,0.0,5.0,2.5,"['Fresh Graduate', 'Mid-Level']"
+Technical Support Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+AI/ML Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Full Stack Developer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+QA Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+Consulting & Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Software Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Management,6.0,8.0,7.0,['Senior']
+Security Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Full Stack Developer,1.0,4.0,2.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Security Engineer,5.0,5.0,5.0,['Mid-Level']
+Technical Support Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Data Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Software Engineer,8.0,15.0,11.5,['Lead / Principal']
+Backend Developer,6.0,12.0,9.0,['Lead / Principal']
+DevOps Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Data Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Business Analyst,4.0,8.0,6.0,"['Mid-Level', 'Senior']"
+Product Manager,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Other (Engineering),0.0,4.0,2.0,"['Fresh Graduate', 'Mid-Level']"
+DevOps Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,4.0,3.5,['Mid-Level']
+Software Engineer,10.0,15.0,12.5,['Lead / Principal']
+DevOps Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Product Manager,2.0,7.0,4.5,"['Junior', 'Senior']"
+Project Manager,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Business Analyst,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Management,10.0,15.0,12.5,['Lead / Principal']
+Other (Engineering),7.0,10.0,8.5,['Lead / Principal']
+Data Analyst,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Product Manager,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,7.0,4.5,"['Junior', 'Senior']"
+Software Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+Security Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Consulting & Specialist,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Marketing & Content,2.0,6.0,4.0,"['Junior', 'Senior']"
+Marketing & Content,2.0,6.0,4.0,"['Junior', 'Senior']"
+Project Manager,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Marketing & Content,2.0,6.0,4.0,"['Junior', 'Senior']"
+Consulting & Specialist,1.0,2.0,1.5,['Junior']
+ERP Specialist,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+QA Engineer,8.0,12.0,10.0,['Lead / Principal']
+AI/ML Engineer,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+Consulting & Specialist,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Consulting & Specialist,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Other (Engineering),2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+Operations & Administration,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Business Analyst,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,2.0,6.0,4.0,"['Junior', 'Senior']"
+Full Stack Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Mobile Developer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Mobile Developer,2.0,7.0,4.5,"['Junior', 'Senior']"
+Technical Support Engineer,0.0,1.0,0.5,"['Fresh Graduate', 'Junior']"
+Product Manager,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,1.0,2.0,1.5,['Junior']
+Consulting & Specialist,2.0,6.0,4.0,"['Junior', 'Senior']"
+Technical Support Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,7.0,12.0,9.5,['Lead / Principal']
+Technical Support Engineer,2.0,8.0,5.0,"['Junior', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+Sales & Business Development,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Other (Engineering),7.0,10.0,8.5,['Lead / Principal']
+Technical Support Engineer,1.0,2.0,1.5,['Junior']
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+QA Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,5.0,8.0,6.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Product Manager,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Operations & Administration,1.0,4.0,2.5,"['Junior', 'Mid-Level']"
+HR & Recruitment,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+ERP Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Data Analyst,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+AI/ML Engineer,3.0,5.0,4.0,['Mid-Level']
+Product Manager,6.0,8.0,7.0,['Senior']
+Operations & Administration,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,4.0,10.0,7.0,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Marketing & Content,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Software Engineer,3.0,5.0,4.0,['Mid-Level']
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Operations & Administration,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Design & Creative,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Operations & Administration,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,2.0,1.5,['Junior']
+Project Manager,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Mobile Developer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+QA Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Business Analyst,7.0,6.0,6.5,['Senior']
+ERP Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,1.0,2.0,1.5,['Junior']
+Product Manager,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Operations & Administration,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Design & Creative,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Data Scientist,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Mobile Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+QA Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Data Analyst,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+Data Scientist,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Operations & Administration,7.0,15.0,11.0,['Lead / Principal']
+Business Analyst,8.0,6.0,7.0,['Senior']
+Consulting & Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+DevOps Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Full Stack Developer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+QA Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Software Engineer,10.0,15.0,12.5,['Lead / Principal']
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,6.0,15.0,10.5,['Lead / Principal']
+Security Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Operations & Administration,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Security Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+ERP Specialist,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Project Manager,8.0,6.0,7.0,['Senior']
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Software Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Consulting & Specialist,1.0,2.0,1.5,['Junior']
+Marketing & Content,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Sales & Business Development,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Data Analyst,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Backend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+AI/ML Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Design & Creative,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Data Analyst,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Mobile Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Security Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Business Analyst,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,0.0,1.0,0.5,"['Fresh Graduate', 'Junior']"
+Mobile Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Security Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Data Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+DevOps Engineer,6.0,10.0,8.0,['Lead / Principal']
+Full Stack Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+QA Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+AI/ML Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,5.0,3.0,"['Junior', 'Mid-Level']"
+Scrum Master,3.0,10.0,6.5,"['Mid-Level', 'Lead / Principal']"
+Sales & Business Development,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Mobile Developer,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+AI/ML Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Backend Developer,0.0,4.0,2.0,"['Fresh Graduate', 'Mid-Level']"
+ERP Specialist,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Software Engineer,2.0,10.0,6.0,"['Junior', 'Lead / Principal']"
+Project Manager,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+Other (Engineering),7.0,6.0,6.5,['Senior']
+Sales & Business Development,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+AI/ML Engineer,0.0,1.0,0.5,"['Fresh Graduate', 'Junior']"
+AI/ML Engineer,1.0,2.0,1.5,['Junior']
+Backend Developer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Backend Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,4.0,8.0,6.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Data Engineer,1.0,5.0,3.0,"['Junior', 'Mid-Level']"
+Consulting & Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+ERP Specialist,1.0,2.0,1.5,['Junior']
+Software Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+Operations & Administration,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Scrum Master,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Full Stack Developer,3.0,5.0,4.0,['Mid-Level']
+Business Analyst,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,7.0,10.0,8.5,['Lead / Principal']
+DevOps Engineer,7.0,10.0,8.5,['Lead / Principal']
+IT Infrastructure Engineer,6.0,10.0,8.0,['Lead / Principal']
+IT Infrastructure Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,6.0,10.0,8.0,['Lead / Principal']
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Project Manager,8.0,12.0,10.0,['Lead / Principal']
+Software Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Sales & Business Development,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Sales & Business Development,4.0,9.0,6.5,"['Mid-Level', 'Senior']"
+Software Engineer,7.0,6.0,6.5,['Senior']
+Product Manager,3.0,5.0,4.0,['Mid-Level']
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,3.0,5.0,4.0,['Mid-Level']
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+ERP Specialist,1.0,4.0,2.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Security Engineer,7.0,6.0,6.5,['Senior']
+Technical Support Engineer,3.0,5.0,4.0,['Mid-Level']
+Full Stack Developer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,1.0,6.0,3.5,"['Junior', 'Senior']"
+ERP Specialist,1.0,4.0,2.5,"['Junior', 'Mid-Level']"
+Technical Support Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+ERP Specialist,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Consulting & Specialist,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+IT Infrastructure Engineer,1.0,2.0,1.5,['Junior']
+IT Infrastructure Engineer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+AI/ML Engineer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Sales & Business Development,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Frontend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+QA Engineer,4.0,6.0,5.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Consulting & Specialist,2.0,4.0,3.0,"['Junior', 'Mid-Level']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+Other (Engineering),2.0,6.0,4.0,"['Junior', 'Senior']"
+QA Engineer,3.0,5.0,4.0,['Mid-Level']
+Management,7.0,10.0,8.5,['Lead / Principal']
+Technical Support Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Other (Engineering),1.0,2.0,1.5,['Junior']
+DevOps Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+IT Infrastructure Engineer,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,3.0,5.0,4.0,['Mid-Level']
+IT Infrastructure Engineer,0.0,5.0,2.5,"['Fresh Graduate', 'Mid-Level']"
+Sales & Business Development,2.0,3.0,2.5,"['Junior', 'Mid-Level']"
+Full Stack Developer,3.0,5.0,4.0,['Mid-Level']
+Project Manager,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+ERP Specialist,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Mobile Developer,5.0,6.0,5.5,"['Mid-Level', 'Senior']"
+Security Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+AI/ML Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,8.0,15.0,11.5,['Lead / Principal']
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Technical Support Engineer,1.0,2.0,1.5,['Junior']
+Operations & Administration,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Consulting & Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Data Engineer,8.0,12.0,10.0,['Lead / Principal']
+Full Stack Developer,5.0,7.0,6.0,"['Mid-Level', 'Senior']"
+IT Infrastructure Engineer,1.0,3.0,2.0,"['Junior', 'Mid-Level']"
+Technical Support Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+ERP Specialist,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Full Stack Developer,0.0,3.0,1.5,"['Fresh Graduate', 'Mid-Level']"
+Full Stack Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Frontend Developer,0.0,5.0,2.5,"['Fresh Graduate', 'Mid-Level']"
+IT Infrastructure Engineer,2.0,6.0,4.0,"['Junior', 'Senior']"
+Data Engineer,4.0,7.0,5.5,"['Mid-Level', 'Senior']"
+QA Engineer,2.0,5.0,3.5,"['Junior', 'Mid-Level']"
+Frontend Developer,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Software Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Backend Developer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Software Engineer,0.0,8.0,4.0,"['Fresh Graduate', 'Senior']"
+Business Analyst,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Business Analyst,5.0,10.0,7.5,"['Mid-Level', 'Lead / Principal']"
+Marketing & Content,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Sales & Business Development,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Software Engineer,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+Operations & Administration,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Management,18.0,6.0,12.0,['Senior']
+ERP Specialist,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Design & Creative,3.0,6.0,4.5,"['Mid-Level', 'Senior']"
+AI/ML Engineer,3.0,7.0,5.0,"['Mid-Level', 'Senior']"
+Operations & Administration,0.0,2.0,1.0,"['Fresh Graduate', 'Junior']"
+Project Manager,3.0,8.0,5.5,"['Mid-Level', 'Senior']"
+Sales & Business Development,2.0,7.0,4.5,"['Junior', 'Senior']"
